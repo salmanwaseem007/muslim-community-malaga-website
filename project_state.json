@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "New project",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "On the Home page, add a copy-to-clipboard icon-only button (no text) immediately to the right of the concept value display. The element to modify is identified by XPath: /html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[5]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/div[3]/span[2]. The button must match exactly the style, size, and icon used by the existing copy-to-clipboard icon-only button on the IBAN value. Clicking it should copy the concept value text to the clipboard. Do not change any other element on the page.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Add copy icon button to concept value on Home page",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

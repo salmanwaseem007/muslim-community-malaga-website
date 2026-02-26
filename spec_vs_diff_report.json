@@ -1,0 +1,21 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-25T11:51:55.361Z",
+  "summary": "The diff only modifies a project_state.json file, which records the feature request as 'pending'. No actual frontend code changes were made to implement the copy-to-clipboard button on the Home page. REQ-1 is entirely unimplemented.",
+  "missing_requirements": [
+    {
+      "id": "REQ-1",
+      "requirement": "On the Home page, add a copy-to-clipboard icon-only button (no text) immediately to the right of the concept value display. The button must match the IBAN copy button's style, size, and icon, and clicking it should copy the concept value to the clipboard.",
+      "reason": "No frontend source files were added or modified. The only change is to project_state.json, which marks the request as 'pending' — meaning the actual UI implementation is absent.",
+      "evidence": [
+        "project_state.json"
+      ]
+    }
+  ],
+  "hallucinated_features": [],
+  "confidence": 0.98,
+  "changed_files": [
+    "project_state.json"
+  ]
+}

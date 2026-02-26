@@ -1,0 +1,43 @@
+{
+  "kind": "build_request",
+  "title": "Add copy icon button to concept value on Home page",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "On the Home page, add a copy-to-clipboard icon-only button (no text) immediately to the right of the concept value display. The element to modify is identified by XPath: /html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[5]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/div[3]/span[2]. The button must match exactly the style, size, and icon used by the existing copy-to-clipboard icon-only button on the IBAN value. Clicking it should copy the concept value text to the clipboard. Do not change any other element on the page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Add a **copy icon only** button (no text) to the right side of the concept value",
+          "Icon should match the style and size of the existing copy icon on the IBAN value copy to clipboard icon only button",
+          "do not change anything else"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A copy icon-only button (no label text) appears immediately to the right of the concept value on the Home page.",
+        "The button's icon, size, and styling are identical to the existing copy icon button on the IBAN value.",
+        "Clicking the button copies the concept value to the clipboard.",
+        "No other elements on the Home page are modified.",
+        "The button is positioned in the element at the specified XPath location."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not change any element other than adding the copy button next to the concept value.",
+    "The copy button must be icon-only — no text label.",
+    "The icon, size, and style must exactly match the existing IBAN copy button."
+  ],
+  "nonGoals": [
+    "Adding copy buttons to any other fields beyond the concept value.",
+    "Changing layout, colors, typography, or any other UI element on the Home page.",
+    "Backend changes."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

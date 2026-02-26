@@ -1,0 +1,25 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add copy icon button to concept value on Home page",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Add a copy-to-clipboard icon-only button next to the concept value display on the Home page, matching the existing IBAN copy button style and functionality",
+      "acceptanceCriteria": [
+        "A copy icon-only button (no label text) appears immediately to the right of the concept value on the Home page.",
+        "The button's icon, size, and styling are identical to the existing copy icon button on the IBAN value.",
+        "Clicking the button copies the concept value to the clipboard.",
+        "No other elements on the Home page are modified.",
+        "The button is positioned in the element at the specified XPath location."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Add a copy-to-clipboard icon-only button immediately to the right of the concept value display (span element at XPath /html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[5]/div[1]/div[1]/div[1]/div[1]/div[2]/div[4]/div[1]/div[3]/span[2]). Locate the existing IBAN copy button implementation and replicate its exact icon, size, styling, and copy functionality for the concept value. Use the same Button component, icon component (likely from lucide-react or similar), and clipboard API call. Ensure the button appears inline with the concept value text and uses identical CSS classes and layout structure as the IBAN copy button. Do not modify any other elements on the page."
+        }
+      ]
+    }
+  ]
+}
